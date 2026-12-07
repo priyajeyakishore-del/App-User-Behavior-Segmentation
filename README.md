@@ -6,7 +6,6 @@ The **App User Behavior Segmentation** project aims to identify different groups
 
 The project uses Exploratory Data Analysis (EDA), Feature Engineering, Feature Selection, Standard Scaling, and K-Means Clustering to segment 50,000 users into four meaningful customer groups.
 
-An interactive Streamlit dashboard is developed to visualize the complete data science workflow, explore customer segments, and present actionable business insights.
 
 ## 🎯 Project Objectives
 
@@ -20,36 +19,6 @@ An interactive Streamlit dashboard is developed to visualize the complete data s
 - Validate clustering performance and stability.
 - Provide actionable business recommendations for each customer segment.
 
-## 📂 Project Structure
-
-```text
-App User Behavior Segmentation/
-│
-├── app.py
-├── requirements.txt
-├── README.md
-│
-├── data/
-│   └── processed/
-│       ├── cleaned_customer_data.csv
-│       ├── customer_identifiers.csv
-│       ├── engineered_features.csv
-│       ├── final_clustering_metrics_7feature.csv
-│       ├── kmeans_final_clusters.csv
-│       ├── pca_7feature_clusters.csv
-│       ├── scaled_features.csv
-│       └── selected_clustering_features.csv
-│
-└── notebooks/
-    ├── 01_Data_Understanding.ipynb
-    ├── 02_Data_Cleaning.ipynb
-    ├── 03_Exploratory_Data_Analysis.ipynb
-    ├── 04_Feature_Engineering.ipynb
-    ├── 05_Feature_Selection.ipynb
-    └── 06_KMeans_Clustering.ipynb
-```
-
-*Note: The notebook filenames above are suggested names; adjust them to match your actual notebook files.*
 
 ## 📊 Dataset Information
 
@@ -183,33 +152,6 @@ The ARI results indicate high consistency across different random seeds. The rel
 - Highest churn risk score: 0.70.
 - Recommended strategy: Investigate churn risk despite recent activity and introduce personalized engagement campaigns.
 
-## 📈 Streamlit Dashboard
-
-The interactive dashboard contains 11 tabs:
-
-1. Overview
-2. Data Understanding
-3. Data Cleaning
-4. Exploratory Data Analysis
-5. Feature Engineering
-6. Feature Selection
-7. Scaling & K-Means
-8. PCA Visualization
-9. Cluster Profiling
-10. Categorical Analysis
-11. Model Validation
-
-Dashboard features include:
-- Interactive Plotly charts.
-- Customer segment distribution.
-- Cluster-wise behavioural analysis.
-- PCA scatter plot.
-- Categorical feature analysis.
-- Chi-square test results.
-- Model evaluation metrics.
-- ARI stability visualization.
-- CSV downloads.
-- Cluster filters.
 
 ## 🛠️ Technologies Used
 
@@ -224,55 +166,8 @@ Dashboard features include:
 | Scikit-learn | Feature scaling, PCA and K-Means |
 | SciPy | Statistical testing |
 | MySQL | Database management, where used in the project |
-| Streamlit | Interactive dashboard |
 | Jupyter Notebook | Development and experimentation |
 
-## 🚀 Installation and Execution
-
-### Prerequisites
-
-- Python installed on your system.
-- Visual Studio Code or another Python IDE.
-- Required project CSV files.
-
-### Step 1: Clone the Repository
-
-```bash
-git clone <your-github-repository-url>
-```
-
-### Step 2: Navigate to the Project Folder
-
-```bash
-cd "App User Behavior Segmentation"
-```
-
-### Step 3: Install Dependencies
-
-```bash
-python -m pip install -r requirements.txt
-```
-
-If `python` is not recognized on Windows, try:
-
-```bash
-py -m pip install -r requirements.txt
-```
-
-The dashboard will open in your default web browser.
-
-## 📦 Requirements
-
-The project dependencies are listed in `requirements.txt`.
-
-```text
-streamlit
-plotly
-pandas
-numpy
-scikit-learn
-scipy
-```
 
 ## 🔮 Future Enhancements
 
